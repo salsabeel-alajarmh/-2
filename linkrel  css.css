@@ -1,0 +1,42 @@
+
+Body   {background-image:url('كارديو .jpg'); 
+Font-size:50px;
+Color:hsla(199, 48%, 39%, 0.329);
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+Font-weight:bold;
+Text-align:center;}
+P { font-size:20px; }
+H1{ font-size:30px; 
+Color:rgba(255, 10, 10, 0.199);  }
+
+Table,th,td {
+Border:1px solid rgb(57, 94, 104);
+Padding:10px;
+}
+ 
+Img  { float:left;  
+Margin-left:30px ;}
+ 
+Sidebar{ 
+Height:100%;
+Width:110px;
+Padding:0px;
+Position:fixed;
+Top:0;
+Left:0;
+Background-color:rgba(107, 112, 59, 0.404);}
+
+Content{
+Padding:10px;
+Position:fixed;
+Left:150p;
+Top: 150px;}
+
+
+
+
+body{background-color: rgba(121, 28, 90, 0.425);
+
+
+}
+
